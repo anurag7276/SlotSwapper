@@ -1,0 +1,122 @@
+.dashboard-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-form {
+  flex: 1;
+  min-width: 300px;
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  align-self: flex-start; 
+}
+
+.dashboard-form h3 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.dashboard-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.dashboard-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.dashboard-form input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+}
+
+.dashboard-form button {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.dashboard-list {
+  flex: 2;
+  min-width: 300px;
+}
+
+.dashboard-list h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.event-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.event-card {
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.event-card h4 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+}
+
+.event-card p {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+}
+
+.event-card .event-status {
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+/* Dynamic status colors */
+.event-status-BUSY {
+  background-color: #f0f0f0;
+  color: #555;
+}
+.event-status-SWAPPABLE {
+  background-color: #e6f7ff;
+  color: #1890ff;
+}
+.event-status-SWAP_PENDING {
+  background-color: #fffbe6;
+  color: #faad14;
+}
+
+.event-actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.event-actions button {
+  font-size: 0.9rem;
+  padding: 8px 12px;
+}
+
+.event-actions .delete-btn {
+  background-color: var(--error-color);
+}
+.event-actions .delete-btn:hover {
+  background-color: #c82333;
+}

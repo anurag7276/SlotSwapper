@@ -1,0 +1,17 @@
+# Dependencies
+/node_modules
+
+# Build folder
+/dist
+
+# Environment Variables
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vite cache
+.vite/

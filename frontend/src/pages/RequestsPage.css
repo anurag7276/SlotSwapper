@@ -1,0 +1,74 @@
+.requests-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.requests-column {
+  flex: 1;
+  min-width: 300px;
+}
+
+.requests-column h2 {
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.request-card {
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.request-card p {
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+.request-card strong {
+  color: var(--text-color);
+}
+
+/* Specific styling for the slots */
+.request-slot {
+  border-left: 3px solid var(--primary-color);
+  padding-left: 1rem;
+  margin: 0.75rem 0;
+  font-size: 0.95rem;
+}
+
+.request-slot.theirs {
+  border-left-color: var(--success-color);
+}
+
+.request-slot-title {
+  font-weight: 700;
+  display: block;
+}
+
+.request-actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.request-actions .accept-btn {
+  background-color: var(--success-color);
+}
+.request-actions .accept-btn:hover {
+  background-color: #218838;
+}
+
+.request-actions .reject-btn {
+  background-color: var(--error-color);
+}
+.request-actions .reject-btn:hover {
+  background-color: #c82333;
+}
