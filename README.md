@@ -6,7 +6,7 @@
 
 ### 🚀 **Live Demo URL** 🚀
 
-**[https://your-live-app-url-here.com](https://your-live-app-url-here.com)**
+**[https://your-live-app-url-here.com](https://slot-swapper-gamma.vercel.app/)**
 
 ---
 
@@ -67,7 +67,7 @@ To set up and run this project on your local machine, please follow these steps.
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_LINK_HERE>
+git clone https://github.com/anurag7276/SlotSwapper.git
 cd SlotSwapper
 ```
 
